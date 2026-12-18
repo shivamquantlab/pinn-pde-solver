@@ -1,0 +1,16 @@
+{
+  "relative_l2_error": 0.011978928225253193,
+  "relative_l2_percent": 1.1978928225253194,
+  "mae": 0.003692394950569535,
+  "rmse": 0.006886691849823296,
+  "max_abs_error": 0.04428521572842026,
+  "train_time_sec": 36.294,
+  "pinn_inference_ms": 4.252,
+  "fdm_solve_ms": 21.438,
+  "final_total_loss": 0.000569402240216732,
+  "final_pde_residual": 0.0005180827574804425,
+  "device": "cpu",
+  "pde_type": "burgers",
+  "eval_param": 0.02,
+  "parametric": false
+}

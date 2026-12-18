@@ -1,0 +1,16 @@
+{
+  "relative_l2_error": 0.0030798686854697096,
+  "relative_l2_percent": 0.30798686854697094,
+  "mae": 0.001137320290353708,
+  "rmse": 0.0014334356118867577,
+  "max_abs_error": 0.007827669382095337,
+  "train_time_sec": 10.843,
+  "pinn_inference_ms": 119.292,
+  "fdm_solve_ms": 3.913,
+  "final_total_loss": 0.0002268082753289491,
+  "final_pde_residual": 0.00017998184193857014,
+  "device": "cpu",
+  "pde_type": "heat",
+  "eval_param": 0.1,
+  "parametric": false
+}
